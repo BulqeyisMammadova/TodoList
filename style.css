@@ -1,0 +1,43 @@
+body{
+    background-color: #eee;
+}
+.section{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+}
+h1{
+    color: #12be12;
+    font: 900 60px "Rubik", sans-serif;
+    letter-spacing: 3px;
+}
+.inp{
+    outline: none;
+    min-width: 280px;
+    border: 1px solid lightgray;
+    border-radius: 6px;
+    padding: 13px;
+    font: 400 14px "Rubik", sans-serif;
+}
+button{
+    min-width: 60px;
+    border: 1px solid lightgray;
+    border-radius: 6px;
+    padding: 13px;
+    font: 400 14px "Rubik", sans-serif;
+    text-align: center;
+}
+.add{background-color: #12be12;}
+.redBtn{background-color: orangered;}
+
+#allList{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.line{
+    text-decoration: line-through;
+}
